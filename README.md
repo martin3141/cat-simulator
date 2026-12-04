@@ -40,4 +40,4 @@ Progress is saved to `cat_save.json` next to the script.
 
 ## Creators
 
-Created by **Charley Roberts** and [martin3141](https://github.com/martin3141).
+Created by **[Charley Roberts](https://github.com/charleyr0)** and [martin3141](https://github.com/martin3141).
