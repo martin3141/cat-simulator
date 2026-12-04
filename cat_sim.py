@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 Cat Simulator - a singing, fish-eating terminal tamagotchi.
+Created by Charley Roberts and martin3141.
 
 Keep your cat fed, happy, rested and healthy. Stats drain in real time,
 and a little while you're away too. Neglect it and it runs away!

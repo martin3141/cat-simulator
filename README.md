@@ -37,3 +37,7 @@ and (more gently) while the game is closed. Neglect it and your cat runs away.
 | `q` | Save and quit |
 
 Progress is saved to `cat_save.json` next to the script.
+
+## Creators
+
+Created by **Charley Roberts** and [martin3141](https://github.com/martin3141).
