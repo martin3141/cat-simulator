@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+cat_save.json
+*.tmp
